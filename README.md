@@ -5,7 +5,7 @@ Final-year Data Science student at **Institut Teknologi Sumatera (ITERA)** and S
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/khnrni)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:khrnnsmaharani@gmail.com)
 
-🇯🇵 **Currently:** awardee of the Cloud Engineer & Japanese Language Scholarship Program (Kebun Academy, ANC Japan, TOKAI Communications), Dec 2026 – Sep 2027, preparing for AWS certification and targeting JLPT N3.
+<img src="jp.png" alt="Japan Flag" width="20" align="absmiddle"> **Currently:** awardee of the Cloud Engineer & Japanese Language Scholarship Program (Kebun Academy, ANC Japan, TOKAI Communications), Dec 2026 – Sep 2027, preparing for AWS certification and targeting JLPT N3.
 
 ## Highlights
 
